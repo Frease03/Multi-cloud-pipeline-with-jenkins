@@ -1,0 +1,28 @@
+{
+  "name": "multicloud-app",
+  "version": "1.0.0",
+  "description": "Multi-cloud application deployed via Jenkins CI/CD",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "keywords": [
+    "multi-cloud",
+    "aws",
+    "azure",
+    "jenkins",
+    "terraform"
+  ],
+  "author": "DevOps Team",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "nodemon": "^3.0.0"
+  }
+}
